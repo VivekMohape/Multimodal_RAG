@@ -8,7 +8,8 @@ def describe_image(image_bytes, api_key):
     b64 = base64.b64encode(image_bytes).decode("utf-8")
 
     response = client.chat.completions.create(
-        model="meta-llama/llama-4-scout-17b-16e-instruct",
+        model="qwen/qwen3.8-27b",
+        reasoning_effort="none",
         messages=[
             {
                 "role": "user",

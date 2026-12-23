@@ -83,7 +83,7 @@ with st.sidebar:
 
     model = st.selectbox(
         "LLM Model",
-        ["llama-3.1-8b-instant", "openai/gpt-oss-120b"]
+        ["openai/gpt-oss-20b", "openai/gpt-oss-120b"]
     )
 
     filter_type = st.radio(

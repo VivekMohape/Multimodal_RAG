@@ -28,7 +28,7 @@ https://rag-with-multimodality.streamlit.app/
 - Multimodal RAG support with image understanding  
 - Vision-based image captioning using:
 
-  `meta-llama/llama-4-scout-17b-16e-instruct`
+  `qwen/qwen3.8-27b`
 
 - Embedding generation using Jina Embeddings v4 API  
 - Vector similarity retrieval with FAISS  
